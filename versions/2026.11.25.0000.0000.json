@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "2026.11.25.0000.0000",
+  "previousGameVersion": "2026.11.03.0000.0000",
+  "previousRows": 880117,
+  "rows": 880119,
+  "added": [
+    "KTGTypeWordTextData#1977",
+    "KTGTypeWordTextData#1990",
+    "KTGTypeWordTextData#1998"
+  ],
+  "rewritten": {
+    "Addon#17562": "FC97A088293FC26E"
+  },
+  "retired": {
+    "KTGTypeWordTextData#1826": "3B1591F136BF7B3B"
+  }
+}

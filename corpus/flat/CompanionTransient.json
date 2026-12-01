@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "sourceLanguage": "en",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "conversation": "CompanionTransient",
   "entries": [
     {
@@ -38849,7 +38849,7 @@
       "unresolved": false,
       "fr": "Hum, hum...",
       "ja": "むむぅ～ん！",
-      "de": "Myuuun!",
+      "de": "Mjuuun!",
       "conversation": "CompanionTransient#560",
       "seq": 2,
       "speakerKind": "unknown",
