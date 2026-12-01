@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "sourceLanguage": "en",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "conversation": "Addon",
   "entries": [
     {
@@ -203556,12 +203556,12 @@
     },
     {
       "gameKey": "Addon#17562",
-      "en": "<switch(gnum83,Early December 2026 \\(JST\\),Late November 2026 \\(PST\\),Early December 2026 \\(GMT\\),Early December 2026 \\(AEDT\\))>",
-      "hash": "FC97A088293FC26E",
+      "en": "the release of Patch 8.0",
+      "hash": "0828EB9FDE0165B4",
       "unresolved": false,
-      "fr": "<switch(gnum83,Jusqu'à début décembre,Jusqu'à fin novembre \\(HNP\\),Jusqu'à début décembre,Jusqu'à début décembre)>",
-      "ja": "<switch(gnum83,2026年12月上旬まで,2026年11月下旬まで\\(北米西部時間/PST\\),2026年12月上旬まで,2026年12月上旬まで)>",
-      "de": "<switch(gnum83,Anfang Dezember 2026 \\(JST\\),Ende November 2026 \\(PST\\),Anfang Dezember 2026 \\(MEZ\\),Anfang Dezember 2026 \\(AEDT\\))>",
+      "fr": "Début de la maintenance de la 8.0",
+      "ja": "パッチ8.0公開に伴うメンテナンス開始まで",
+      "de": "zur Wartung für Patch 8.0",
       "conversation": "Addon#17562",
       "seq": 0,
       "speakerKind": "unknown",

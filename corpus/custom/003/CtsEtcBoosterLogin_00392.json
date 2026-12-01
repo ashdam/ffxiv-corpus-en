@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "sourceLanguage": "en",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "conversation": "custom/003/CtsEtcBoosterLogin_00392",
   "entries": [
     {
@@ -363,7 +363,7 @@
       "unresolved": true,
       "fr": "Vous avez lu votre <frnoun(Item,12,lnum1,1,1)> et terminé l'épopée jusqu'à la quête “Voyage au bout de la brume”<nbsp>!",
       "ja": "<sheet(Item,lnum1,0)>を読み、<br>メインシナリオ「ウィンタラーの策動編」の、<br>クエスト「霧の中の理想郷」までコンプリート済となりました。",
-      "de": "Du hast <denoun(Item,2,lnum1,1,4,1)> gelesen und damit das Hauptszenario von „Nebelland hab ich gesehen“ abgeschlossen!",
+      "de": "Du hast <denoun(Item,2,lnum1,1,4,1)> gelesen und damit das Hauptszenario bis inklusive „Nebelland hab ich gesehen“ abgeschlossen!",
       "conversation": "custom/003/CtsEtcBoosterLogin_00392",
       "seq": 22,
       "speaker": "MAIN",
@@ -411,7 +411,7 @@
       "unresolved": false,
       "fr": "Augmentez votre niveau en participant à différentes missions, comme le donjon sans fond “Sanctuaire des pèlerins”, le donjon à embranchements “Contes du Camelot” ou la roulette “mission aléatoire<nbsp>: gain de niveaux”\u00A0!",
       "ja": "ディープダンジョン『ピルグリム・トラバース』、<br>ヴァリアントダンジョン『商客物語』、<br>『レベリングダンジョン』などに挑戦し、レベルを上げましょう！",
-      "de": "Trainiere deine Charakter in Stufensteigerungs-Dungeons und tiefen oder unsteten Gewölben, um Erfahrung zu sammeln und in der Stufe aufzusteigen.",
+      "de": "Trainiere deinen Charakter in Stufensteigerungs-Dungeons und tiefen oder unsteten Gewölben, um Erfahrung zu sammeln und in der Stufe aufzusteigen.",
       "conversation": "custom/003/CtsEtcBoosterLogin_00392",
       "seq": 25,
       "speaker": "MAIN",
