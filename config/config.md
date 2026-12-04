@@ -2,20 +2,55 @@
 
 ## extraction.json
 
-Defines the sheets and text columns that CorpusExtractor reads from the game.
-PackBuilder and CorpusValidator use the same definition. Do not copy it into language packs.
+Selects the game sheets and text columns that CorpusExtractor extracts.
+PackBuilder and CorpusValidator read the same file. Do not copy it into a language pack.
 
 ```json
 {
-  "Addon": [0],
-  "ClassJob": [0, 1, 30]
+  "sheets": {
+    "flat/Addon": [0],
+    "flat/TextCommand": [7,8,9],
+    "quest/*": [1]
+  },
+  "exclude": [
+    "quest/*/Tst*"
+  ],
+  "keepEmpty": {
+    "flat/TextCommand": { "columns": [8,9], "when": [5] }
+  }
 }
 ```
 
-Each key is a sheet name. Its value lists the approved text column indexes, starting at zero.
-Keep identifiers, lookup fields and file paths outside this definition.
-Keep a selected text cell when at least one of EN, FR, DE or JA contains text.
-Only `""` is empty. Preserve whitespace as text.
+Keys are corpus paths without `.json`. A flat sheet is `flat/<Sheet>`. Other sheets use the game path.
+`*` matches any characters, `/` included. Do not use it in the first path segment.
+
+### sheets
+
+The value lists the approved text columns. Column indexes start at 0.
+Do not approve identifiers, lookup fields or file paths.
+Write each flat sheet name in full, without `*`.
+An exact name has priority over a pattern. Patterns that match the same sheet must have the same columns.
+A cell is extracted when EN, FR, DE or JA has text. Only `""` is empty.
+
+### exclude
+
+Sheets that are not extracted. `*` is permitted, also under `flat/`.
+An exclusion has priority over `sheets`. Do not write the same exact name in both.
+Exclude a sheet when it has no translatable text. To exclude one row, use `excluded-rows.json`.
+
+### keepEmpty
+
+Extracts the `columns` of a flat sheet when they are empty in EN, FR, DE and JA.
+The row must have text in a `when` column. The `when` columns are not extracted.
+`columns` must be approved in `sheets`.
+Use it when a language pack can add text that the official languages do not have, for example command aliases.
+
+### Checks
+
+Source sync stops when:
+
+- a pattern or an exclusion matches no game sheet;
+- a game sheet has text and is not in `sheets` or `exclude`.
 
 ## gender-overrides.json
 
@@ -72,6 +107,7 @@ Source exclusions shared by all language packs.
 
 Each group requires `why` and `rows`. Each row requires its exact source `gameKey` and `hash`.
 Copy the hash from the corpus. An exclusion applies only while its hash matches the current source row.
+A row must be in a sheet and column that `extraction.json` extracts. To exclude a full sheet, use `exclude` in `extraction.json`.
 `_comment` can state file-level restrictions.
 
 ### How to add an exclusion
