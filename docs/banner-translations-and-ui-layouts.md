@@ -193,7 +193,6 @@ including repeated list rows. Other ULD properties are not supported.
 PackBuilder checks the original hash, node type, identifiers and expected values, then applies and
 verifies the changes. After a game update, review changed originals before updating hashes or
 expected values. Use the actual original's hash and node IDs, not values copied from an example.
-The patch schema is [layout.schema.json](https://github.com/ashdam/corpus-extractor/blob/main/PackBuilder/schemas/layout.schema.json).
 
 ## LP reviewer: local build and visual review
 

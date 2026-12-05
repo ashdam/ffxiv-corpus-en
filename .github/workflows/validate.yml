@@ -48,7 +48,7 @@ jobs:
         uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
         with:
           repository: ashdam/corpus-extractor
-          ref: 205032c9334ca07e0b453112121d3436cfb81b6f
+          ref: 53ab05a60629a7a625c88d0a81aa17f26f533772
           path: Tools
           token: ${{ steps.read-token.outputs.token }}
           persist-credentials: false
@@ -64,7 +64,7 @@ jobs:
             corpus-structure-json,
             corpus-structure-file-identity,
             corpus-structure-unique-game-key,
-            corpus-structure-game-version-unique,
+            corpus-structure-gameversion,
             corpus-structure-source-exclusions,
             corpus-structure-gender-overrides,
             corpus-macros-syntax
